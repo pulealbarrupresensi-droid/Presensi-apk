@@ -1,0 +1,8 @@
+{
+  "appId": "com.komunitas.absensi2",
+  "appName": "Absensi Anggota 2",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
